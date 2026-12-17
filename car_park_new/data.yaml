@@ -1,0 +1,10 @@
+train: car_park_new/images/train
+val: car_park_new/images/val
+
+nc: 4
+
+names:
+  - 1
+  - 2
+  - 3
+  - Full

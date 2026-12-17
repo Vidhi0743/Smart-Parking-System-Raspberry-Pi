@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+*.cache
+runs/
+*.ncnn_model/
+*.ncnn.param
+*.ncnn.bin
